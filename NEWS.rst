@@ -10,6 +10,7 @@ Version 0.1.8 -- unreleased
    wheel wrongly tagged ``abi3`` that could not be installed
  * Fix possible crashes when actions are started or waited for from
    several threads at the same time
+ * Require CFFI 2.1 or newer for building from source
 
 Version 0.1.7 -- 2024-07-02 -- PyPI__ -- diff__
  * Restore the ``x86_64`` Linux wheels that were missing from 0.1.6
